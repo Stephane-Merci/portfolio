@@ -3,7 +3,7 @@
 ```bash
 npm install
 npm run dev       # work locally
-npm run build     # produces dist/, ready for any static host
+npm run build     # produces docs/, which GitHub Pages serves: run it before each push
 ```
 
 - `src/content.js`: all text (English and French), projects, career, booking hours, links

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stephane Noupouwo, machine learning and software engineer</title>
+  <meta name="description" content="Portfolio of Stephane Noupouwo: computer vision, machine learning and full-stack software. MS in AI at Carnegie Mellon University Africa." />
+  <meta property="og:title" content="Stephane Noupouwo" />
+  <meta property="og:description" content="Computer vision, machine learning and full-stack software." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#04140e" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <script>
+    (function () {
+      var d = document.documentElement, t, l;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      d.dataset.theme = t || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      d.lang = l || ((navigator.language || 'en').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en');
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/index-twbzeAz2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-JjPD-SOE.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-t="skip">Skip to content</a>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="bar glass">
+    <a class="brand" href="#top">Stephane Noupouwo</a>
+    <nav id="nav">
+      <a href="#craft" data-t="nav_craft">Approach</a>
+      <a href="#work" data-t="nav_work">Work</a>
+      <a href="#research" data-t="nav_research">Research</a>
+      <a href="#career" data-t="nav_career">Career</a>
+    </nav>
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Language / Langue">
+        <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+        <button type="button" data-lang="fr" lang="fr" aria-label="Français">FR</button>
+      </div>
+      <button type="button" class="icon" id="theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+      </button>
+      <a class="btn small" href="#booking" data-t="nav_book">Book a call</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <img class="hero-person" src="./img/stephane-standing.webp" alt="Stephane Noupouwo, smiling, arms crossed, in a light blue shirt" width="828" height="1500" fetchpriority="high" />
+      <div class="hero-copy">
+        <h1><span>Stephane</span> <span>Noupouwo</span></h1>
+        <p class="lead" data-t="hero_lead">I build machine learning and software that people use every day, from telecom data in Douala to workforce planning in Montreal.</p>
+        <p class="muted" data-t="hero_status">Studying AI at Carnegie Mellon University Africa. Open to machine learning internships.</p>
+        <div class="row">
+          <a class="btn" href="#work" data-t="hero_work">See the work</a>
+          <p class="clock"><time id="kigali">00:00</time> <span data-t="hero_time">in Kigali, live on the dial</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="craft" class="craft">
+      <div class="craft-pin">
+        <div id="chapters" class="chapters"></div>
+        <nav id="rail" class="rail glass"></nav>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-photo">
+        <img src="./img/stephane-studio.webp" alt="Stephane Noupouwo in a white shirt with navy collar and cuffs" loading="lazy" width="739" height="924" />
+      </div>
+      <div class="about-copy glass">
+        <h2 data-t="about_h">I like problems with real constraints.</h2>
+        <p data-t="about_1"></p>
+        <p data-t="about_2"></p>
+        <a class="btn" data-cv download data-t="cv">Download my CV</a>
+      </div>
+    </section>
+
+    <section id="work" class="work">
+      <div class="work-head">
+        <h2 data-t="work_h">Selected work</h2>
+        <div class="arrows">
+          <button type="button" class="icon ring" id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          <button type="button" class="icon ring" id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        </div>
+      </div>
+      <div id="vitrine" class="vitrine"></div>
+      <div id="tabs" class="tabs"></div>
+      <div id="detail" class="detail" aria-live="polite"></div>
+      <div class="more"><h3 data-t="more_h">More on GitHub</h3><ul id="more"></ul></div>
+    </section>
+
+    <section id="research" class="research">
+      <h2 data-t="research_h">Research</h2>
+      <div id="papers" class="papers"></div>
+    </section>
+
+    <section id="career" class="career">
+      <div class="bezel-wrap" aria-hidden="true"><svg id="bezel" viewBox="-500 -500 1000 1000"></svg><i></i></div>
+      <div class="career-main">
+        <h2 data-t="career_h">Career so far</h2>
+        <ol id="roles"></ol>
+        <div class="honours">
+          <div><h3 data-t="dist_h">Distinctions</h3><ul id="dist"></ul></div>
+          <div><h3 data-t="cert_h">Certifications</h3><ul id="cert"></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking">
+      <div class="book-copy">
+        <h2 data-t="book_h">Pick a time. The watch will follow.</h2>
+        <p data-t="book_p"></p>
+        <div id="seat" aria-hidden="true"></div>
+      </div>
+      <form class="book-panel glass" id="book" novalidate>
+        <div class="cal-head">
+          <h3 id="month" aria-live="polite"></h3>
+          <div>
+            <button type="button" class="icon" id="mprev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+            <button type="button" class="icon" id="mnext"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          </div>
+        </div>
+        <div id="cal" class="cal"></div>
+        <div id="slots" class="slots"></div>
+        <label><span data-t="book_name">Your name</span><input id="bname" autocomplete="name" maxlength="80" /></label>
+        <label><span data-t="book_topic">What would you like to talk about?</span><input id="btopic" maxlength="200" /></label>
+        <div id="actions" class="actions"></div>
+        <p id="bmsg" class="msg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <h2 data-t="contact_h">Or write to me</h2>
+    <a class="mail" data-mail></a>
+    <div class="foot">
+      <a data-github>GitHub</a>
+      <a data-linkedin>LinkedIn</a>
+      <a data-cv download data-t="cv">Download my CV</a>
+      <a href="#top" data-t="to_top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
